@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ivory: #f8f8f8;
+  --color-nude: #e8d8cf;
+  --color-champagne: #c5a880;
+  --font-sans: 'Jost', Arial, sans-serif;
+  --font-brand: 'Bad Script', 'Jost', Arial, sans-serif;
+}
+
+@layer base {
+  body {
+    margin: 0;
+    min-width: 320px;
+    background: var(--color-ivory);
+    color: #171717;
+    font-family: var(--font-sans);
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+  }
+
+  fieldset { min-inline-size: 0; }
+
+  :focus-visible {
+    outline: 2px solid #171717;
+    outline-offset: 4px;
+  }
+
+  html:has(dialog[open]) { overflow: hidden; }
+
+  nav a[aria-current="page"] { text-decoration: underline; text-underline-offset: 6px; }
+}
+
+@layer components {
+  .button {
+    @apply inline-flex min-h-11 cursor-pointer items-center justify-center gap-2 border border-stone-900 bg-white px-5 py-3 text-sm font-medium text-stone-900 transition-colors enabled:hover:bg-stone-900 enabled:hover:text-white disabled:cursor-not-allowed disabled:opacity-50 motion-reduce:transition-none;
+  }
+  .button-primary {
+    @apply bg-stone-950 text-white enabled:hover:bg-stone-700;
+  }
+  .button[href]:hover {
+    @apply bg-stone-900 text-white;
+  }
+  .button-secondary {
+    @apply bg-white text-stone-950;
+  }
+  .button-ghost {
+    @apply border-transparent bg-transparent px-3 text-stone-900 enabled:hover:bg-stone-100 enabled:hover:text-stone-950;
+  }
+  .input {
+    @apply min-h-11 min-w-0 w-full rounded-none border border-stone-400 bg-white px-4 py-3 text-base text-stone-950 placeholder:text-stone-500 disabled:cursor-not-allowed disabled:bg-stone-100 disabled:text-stone-600 aria-invalid:border-red-700;
+  }
+  .modal {
+    @apply fixed inset-0 m-auto max-h-[90dvh] w-[calc(100%-2rem)] max-w-lg overflow-y-auto border border-stone-300 bg-white p-6 text-stone-950 shadow-xl sm:p-8;
+  }
+  .modal::backdrop {
+    background: rgb(0 0 0 / 45%);
+  }
+}

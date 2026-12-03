@@ -1,0 +1,873 @@
+{
+  "version": 1,
+  "products": [
+    {
+      "key": "dj-83",
+      "name": "Áo sơ mi caro xanh đen",
+      "category": "ao-so-mi",
+      "price": 329000,
+      "color": "Xanh đen",
+      "material": "Cotton",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "source": "https://dummyjson.com/products/83",
+      "slug": "aura-demo-dj-83",
+      "description": "Áo sơ mi caro xanh đen. Bộ sưu tập mẫu Aura & Gem dùng để trải nghiệm chọn sản phẩm, phối đồ và đặt hàng COD. Chất liệu, màu sắc, kích cỡ và giá là dữ liệu minh họa; ảnh tham khảo từ nguồn công khai.",
+      "images": [
+        {
+          "file": "images/dj-83-1.webp",
+          "url": "https://cdn.dummyjson.com/product-images/mens-shirts/blue-&-black-check-shirt/1.webp"
+        },
+        {
+          "file": "images/dj-83-2.webp",
+          "url": "https://cdn.dummyjson.com/product-images/mens-shirts/blue-&-black-check-shirt/2.webp"
+        }
+      ]
+    },
+    {
+      "key": "dj-84",
+      "name": "Áo thun thể thao Aorus",
+      "category": "ao-thun",
+      "price": 249000,
+      "color": "Trắng",
+      "material": "Cotton",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "source": "https://dummyjson.com/products/84",
+      "slug": "aura-demo-dj-84",
+      "description": "Áo thun thể thao Aorus. Bộ sưu tập mẫu Aura & Gem dùng để trải nghiệm chọn sản phẩm, phối đồ và đặt hàng COD. Chất liệu, màu sắc, kích cỡ và giá là dữ liệu minh họa; ảnh tham khảo từ nguồn công khai.",
+      "images": [
+        {
+          "file": "images/dj-84-1.webp",
+          "url": "https://cdn.dummyjson.com/product-images/mens-shirts/gigabyte-aorus-men-tshirt/1.webp"
+        },
+        {
+          "file": "images/dj-84-2.webp",
+          "url": "https://cdn.dummyjson.com/product-images/mens-shirts/gigabyte-aorus-men-tshirt/2.webp"
+        }
+      ]
+    },
+    {
+      "key": "dj-85",
+      "name": "Áo sơ mi caro nam",
+      "category": "ao-so-mi",
+      "price": 359000,
+      "color": "Đỏ đen",
+      "material": "Cotton",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "source": "https://dummyjson.com/products/85",
+      "slug": "aura-demo-dj-85",
+      "description": "Áo sơ mi caro nam. Bộ sưu tập mẫu Aura & Gem dùng để trải nghiệm chọn sản phẩm, phối đồ và đặt hàng COD. Chất liệu, màu sắc, kích cỡ và giá là dữ liệu minh họa; ảnh tham khảo từ nguồn công khai.",
+      "images": [
+        {
+          "file": "images/dj-85-1.webp",
+          "url": "https://cdn.dummyjson.com/product-images/mens-shirts/man-plaid-shirt/1.webp"
+        },
+        {
+          "file": "images/dj-85-2.webp",
+          "url": "https://cdn.dummyjson.com/product-images/mens-shirts/man-plaid-shirt/2.webp"
+        }
+      ]
+    },
+    {
+      "key": "dj-86",
+      "name": "Áo sơ mi nam ngắn tay",
+      "category": "ao-so-mi",
+      "price": 299000,
+      "color": "Xanh",
+      "material": "Cotton",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "source": "https://dummyjson.com/products/86",
+      "slug": "aura-demo-dj-86",
+      "description": "Áo sơ mi nam ngắn tay. Bộ sưu tập mẫu Aura & Gem dùng để trải nghiệm chọn sản phẩm, phối đồ và đặt hàng COD. Chất liệu, màu sắc, kích cỡ và giá là dữ liệu minh họa; ảnh tham khảo từ nguồn công khai.",
+      "images": [
+        {
+          "file": "images/dj-86-1.webp",
+          "url": "https://cdn.dummyjson.com/product-images/mens-shirts/man-short-sleeve-shirt/1.webp"
+        },
+        {
+          "file": "images/dj-86-2.webp",
+          "url": "https://cdn.dummyjson.com/product-images/mens-shirts/man-short-sleeve-shirt/2.webp"
+        }
+      ]
+    },
+    {
+      "key": "dj-87",
+      "name": "Áo sơ mi kẻ ô cổ điển",
+      "category": "ao-so-mi",
+      "price": 389000,
+      "color": "Caro",
+      "material": "Cotton",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "source": "https://dummyjson.com/products/87",
+      "slug": "aura-demo-dj-87",
+      "description": "Áo sơ mi kẻ ô cổ điển. Bộ sưu tập mẫu Aura & Gem dùng để trải nghiệm chọn sản phẩm, phối đồ và đặt hàng COD. Chất liệu, màu sắc, kích cỡ và giá là dữ liệu minh họa; ảnh tham khảo từ nguồn công khai.",
+      "images": [
+        {
+          "file": "images/dj-87-1.webp",
+          "url": "https://cdn.dummyjson.com/product-images/mens-shirts/men-check-shirt/1.webp"
+        },
+        {
+          "file": "images/dj-87-2.webp",
+          "url": "https://cdn.dummyjson.com/product-images/mens-shirts/men-check-shirt/2.webp"
+        }
+      ]
+    },
+    {
+      "key": "dj-154",
+      "name": "Kính mát gọng đen",
+      "category": "kinh-mat",
+      "price": 199000,
+      "color": "Đen",
+      "material": "Acetate",
+      "sizes": [
+        "One size"
+      ],
+      "source": "https://dummyjson.com/products/154",
+      "slug": "aura-demo-dj-154",
+      "description": "Kính mát gọng đen. Bộ sưu tập mẫu Aura & Gem dùng để trải nghiệm chọn sản phẩm, phối đồ và đặt hàng COD. Chất liệu, màu sắc, kích cỡ và giá là dữ liệu minh họa; ảnh tham khảo từ nguồn công khai.",
+      "images": [
+        {
+          "file": "images/dj-154-1.webp",
+          "url": "https://cdn.dummyjson.com/product-images/sunglasses/black-sun-glasses/1.webp"
+        },
+        {
+          "file": "images/dj-154-2.webp",
+          "url": "https://cdn.dummyjson.com/product-images/sunglasses/black-sun-glasses/2.webp"
+        }
+      ]
+    },
+    {
+      "key": "dj-155",
+      "name": "Kính mát cổ điển",
+      "category": "kinh-mat",
+      "price": 259000,
+      "color": "Nâu",
+      "material": "Acetate",
+      "sizes": [
+        "One size"
+      ],
+      "source": "https://dummyjson.com/products/155",
+      "slug": "aura-demo-dj-155",
+      "description": "Kính mát cổ điển. Bộ sưu tập mẫu Aura & Gem dùng để trải nghiệm chọn sản phẩm, phối đồ và đặt hàng COD. Chất liệu, màu sắc, kích cỡ và giá là dữ liệu minh họa; ảnh tham khảo từ nguồn công khai.",
+      "images": [
+        {
+          "file": "images/dj-155-1.webp",
+          "url": "https://cdn.dummyjson.com/product-images/sunglasses/classic-sun-glasses/1.webp"
+        },
+        {
+          "file": "images/dj-155-2.webp",
+          "url": "https://cdn.dummyjson.com/product-images/sunglasses/classic-sun-glasses/2.webp"
+        }
+      ]
+    },
+    {
+      "key": "dj-156",
+      "name": "Kính mát xanh đen",
+      "category": "kinh-mat",
+      "price": 279000,
+      "color": "Xanh đen",
+      "material": "Acetate",
+      "sizes": [
+        "One size"
+      ],
+      "source": "https://dummyjson.com/products/156",
+      "slug": "aura-demo-dj-156",
+      "description": "Kính mát xanh đen. Bộ sưu tập mẫu Aura & Gem dùng để trải nghiệm chọn sản phẩm, phối đồ và đặt hàng COD. Chất liệu, màu sắc, kích cỡ và giá là dữ liệu minh họa; ảnh tham khảo từ nguồn công khai.",
+      "images": [
+        {
+          "file": "images/dj-156-1.webp",
+          "url": "https://cdn.dummyjson.com/product-images/sunglasses/green-and-black-glasses/1.webp"
+        },
+        {
+          "file": "images/dj-156-2.webp",
+          "url": "https://cdn.dummyjson.com/product-images/sunglasses/green-and-black-glasses/2.webp"
+        }
+      ]
+    },
+    {
+      "key": "dj-157",
+      "name": "Kính thời trang dự tiệc",
+      "category": "kinh-mat",
+      "price": 229000,
+      "color": "Phối màu",
+      "material": "Acetate",
+      "sizes": [
+        "One size"
+      ],
+      "source": "https://dummyjson.com/products/157",
+      "slug": "aura-demo-dj-157",
+      "description": "Kính thời trang dự tiệc. Bộ sưu tập mẫu Aura & Gem dùng để trải nghiệm chọn sản phẩm, phối đồ và đặt hàng COD. Chất liệu, màu sắc, kích cỡ và giá là dữ liệu minh họa; ảnh tham khảo từ nguồn công khai.",
+      "images": [
+        {
+          "file": "images/dj-157-1.webp",
+          "url": "https://cdn.dummyjson.com/product-images/sunglasses/party-glasses/1.webp"
+        },
+        {
+          "file": "images/dj-157-2.webp",
+          "url": "https://cdn.dummyjson.com/product-images/sunglasses/party-glasses/2.webp"
+        }
+      ]
+    },
+    {
+      "key": "dj-158",
+      "name": "Kính mát dạo phố",
+      "category": "kinh-mat",
+      "price": 319000,
+      "color": "Đen",
+      "material": "Acetate",
+      "sizes": [
+        "One size"
+      ],
+      "source": "https://dummyjson.com/products/158",
+      "slug": "aura-demo-dj-158",
+      "description": "Kính mát dạo phố. Bộ sưu tập mẫu Aura & Gem dùng để trải nghiệm chọn sản phẩm, phối đồ và đặt hàng COD. Chất liệu, màu sắc, kích cỡ và giá là dữ liệu minh họa; ảnh tham khảo từ nguồn công khai.",
+      "images": [
+        {
+          "file": "images/dj-158-1.webp",
+          "url": "https://cdn.dummyjson.com/product-images/sunglasses/sunglasses/1.webp"
+        },
+        {
+          "file": "images/dj-158-2.webp",
+          "url": "https://cdn.dummyjson.com/product-images/sunglasses/sunglasses/2.webp"
+        }
+      ]
+    },
+    {
+      "key": "dj-172",
+      "name": "Túi xách nữ xanh",
+      "category": "tui-xach",
+      "price": 459000,
+      "color": "Xanh",
+      "material": "Da tổng hợp",
+      "sizes": [
+        "One size"
+      ],
+      "source": "https://dummyjson.com/products/172",
+      "slug": "aura-demo-dj-172",
+      "description": "Túi xách nữ xanh. Bộ sưu tập mẫu Aura & Gem dùng để trải nghiệm chọn sản phẩm, phối đồ và đặt hàng COD. Chất liệu, màu sắc, kích cỡ và giá là dữ liệu minh họa; ảnh tham khảo từ nguồn công khai.",
+      "images": [
+        {
+          "file": "images/dj-172-1.webp",
+          "url": "https://cdn.dummyjson.com/product-images/womens-bags/blue-women's-handbag/1.webp"
+        },
+        {
+          "file": "images/dj-172-2.webp",
+          "url": "https://cdn.dummyjson.com/product-images/womens-bags/blue-women's-handbag/2.webp"
+        }
+      ]
+    },
+    {
+      "key": "dj-173",
+      "name": "Túi da nữ Heshe",
+      "category": "tui-xach",
+      "price": 599000,
+      "color": "Nâu",
+      "material": "Da tổng hợp",
+      "sizes": [
+        "One size"
+      ],
+      "source": "https://dummyjson.com/products/173",
+      "slug": "aura-demo-dj-173",
+      "description": "Túi da nữ Heshe. Bộ sưu tập mẫu Aura & Gem dùng để trải nghiệm chọn sản phẩm, phối đồ và đặt hàng COD. Chất liệu, màu sắc, kích cỡ và giá là dữ liệu minh họa; ảnh tham khảo từ nguồn công khai.",
+      "images": [
+        {
+          "file": "images/dj-173-1.webp",
+          "url": "https://cdn.dummyjson.com/product-images/womens-bags/heshe-women's-leather-bag/1.webp"
+        },
+        {
+          "file": "images/dj-173-2.webp",
+          "url": "https://cdn.dummyjson.com/product-images/womens-bags/heshe-women's-leather-bag/2.webp"
+        }
+      ]
+    },
+    {
+      "key": "dj-174",
+      "name": "Túi xách nữ thanh lịch",
+      "category": "tui-xach",
+      "price": 649000,
+      "color": "Xanh pastel",
+      "material": "Da tổng hợp",
+      "sizes": [
+        "One size"
+      ],
+      "source": "https://dummyjson.com/products/174",
+      "slug": "aura-demo-dj-174",
+      "description": "Túi xách nữ thanh lịch. Bộ sưu tập mẫu Aura & Gem dùng để trải nghiệm chọn sản phẩm, phối đồ và đặt hàng COD. Chất liệu, màu sắc, kích cỡ và giá là dữ liệu minh họa; ảnh tham khảo từ nguồn công khai.",
+      "images": [
+        {
+          "file": "images/dj-174-1.webp",
+          "url": "https://cdn.dummyjson.com/product-images/womens-bags/prada-women-bag/1.webp"
+        },
+        {
+          "file": "images/dj-174-2.webp",
+          "url": "https://cdn.dummyjson.com/product-images/womens-bags/prada-women-bag/2.webp"
+        }
+      ]
+    },
+    {
+      "key": "dj-175",
+      "name": "Balo da trắng",
+      "category": "tui-xach",
+      "price": 429000,
+      "color": "Trắng",
+      "material": "Da tổng hợp",
+      "sizes": [
+        "One size"
+      ],
+      "source": "https://dummyjson.com/products/175",
+      "slug": "aura-demo-dj-175",
+      "description": "Balo da trắng. Bộ sưu tập mẫu Aura & Gem dùng để trải nghiệm chọn sản phẩm, phối đồ và đặt hàng COD. Chất liệu, màu sắc, kích cỡ và giá là dữ liệu minh họa; ảnh tham khảo từ nguồn công khai.",
+      "images": [
+        {
+          "file": "images/dj-175-1.webp",
+          "url": "https://cdn.dummyjson.com/product-images/womens-bags/white-faux-leather-backpack/1.webp"
+        },
+        {
+          "file": "images/dj-175-2.webp",
+          "url": "https://cdn.dummyjson.com/product-images/womens-bags/white-faux-leather-backpack/2.webp"
+        }
+      ]
+    },
+    {
+      "key": "dj-176",
+      "name": "Túi xách nữ đen",
+      "category": "tui-xach",
+      "price": 499000,
+      "color": "Đen",
+      "material": "Da tổng hợp",
+      "sizes": [
+        "One size"
+      ],
+      "source": "https://dummyjson.com/products/176",
+      "slug": "aura-demo-dj-176",
+      "description": "Túi xách nữ đen. Bộ sưu tập mẫu Aura & Gem dùng để trải nghiệm chọn sản phẩm, phối đồ và đặt hàng COD. Chất liệu, màu sắc, kích cỡ và giá là dữ liệu minh họa; ảnh tham khảo từ nguồn công khai.",
+      "images": [
+        {
+          "file": "images/dj-176-1.webp",
+          "url": "https://cdn.dummyjson.com/product-images/womens-bags/women-handbag-black/1.webp"
+        },
+        {
+          "file": "images/dj-176-2.webp",
+          "url": "https://cdn.dummyjson.com/product-images/womens-bags/women-handbag-black/2.webp"
+        }
+      ]
+    },
+    {
+      "key": "dj-177",
+      "name": "Đầm hoa dáng xòe",
+      "category": "vay-dam",
+      "price": 890000,
+      "color": "Đen hoa",
+      "material": "Vải phối",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "source": "https://dummyjson.com/products/177",
+      "slug": "aura-demo-dj-177",
+      "description": "Đầm hoa dáng xòe. Bộ sưu tập mẫu Aura & Gem dùng để trải nghiệm chọn sản phẩm, phối đồ và đặt hàng COD. Chất liệu, màu sắc, kích cỡ và giá là dữ liệu minh họa; ảnh tham khảo từ nguồn công khai.",
+      "images": [
+        {
+          "file": "images/dj-177-1.webp",
+          "url": "https://cdn.dummyjson.com/product-images/womens-dresses/black-women's-gown/1.webp"
+        },
+        {
+          "file": "images/dj-177-2.webp",
+          "url": "https://cdn.dummyjson.com/product-images/womens-dresses/black-women's-gown/2.webp"
+        }
+      ]
+    },
+    {
+      "key": "dj-178",
+      "name": "Đầm đỏ cúp ngực",
+      "category": "vay-dam",
+      "price": 749000,
+      "color": "Đỏ",
+      "material": "Vải phối",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "source": "https://dummyjson.com/products/178",
+      "slug": "aura-demo-dj-178",
+      "description": "Đầm đỏ cúp ngực. Bộ sưu tập mẫu Aura & Gem dùng để trải nghiệm chọn sản phẩm, phối đồ và đặt hàng COD. Chất liệu, màu sắc, kích cỡ và giá là dữ liệu minh họa; ảnh tham khảo từ nguồn công khai.",
+      "images": [
+        {
+          "file": "images/dj-178-1.webp",
+          "url": "https://cdn.dummyjson.com/product-images/womens-dresses/corset-leather-with-skirt/1.webp"
+        },
+        {
+          "file": "images/dj-178-2.webp",
+          "url": "https://cdn.dummyjson.com/product-images/womens-dresses/corset-leather-with-skirt/2.webp"
+        }
+      ]
+    },
+    {
+      "key": "dj-179",
+      "name": "Đầm đen cúp ngực",
+      "category": "vay-dam",
+      "price": 699000,
+      "color": "Đen",
+      "material": "Vải phối",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "source": "https://dummyjson.com/products/179",
+      "slug": "aura-demo-dj-179",
+      "description": "Đầm đen cúp ngực. Bộ sưu tập mẫu Aura & Gem dùng để trải nghiệm chọn sản phẩm, phối đồ và đặt hàng COD. Chất liệu, màu sắc, kích cỡ và giá là dữ liệu minh họa; ảnh tham khảo từ nguồn công khai.",
+      "images": [
+        {
+          "file": "images/dj-179-1.webp",
+          "url": "https://cdn.dummyjson.com/product-images/womens-dresses/corset-with-black-skirt/1.webp"
+        },
+        {
+          "file": "images/dj-179-2.webp",
+          "url": "https://cdn.dummyjson.com/product-images/womens-dresses/corset-with-black-skirt/2.webp"
+        }
+      ]
+    },
+    {
+      "key": "dj-180",
+      "name": "Đầm trắng chấm bi",
+      "category": "vay-dam",
+      "price": 559000,
+      "color": "Trắng",
+      "material": "Vải phối",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "source": "https://dummyjson.com/products/180",
+      "slug": "aura-demo-dj-180",
+      "description": "Đầm trắng chấm bi. Bộ sưu tập mẫu Aura & Gem dùng để trải nghiệm chọn sản phẩm, phối đồ và đặt hàng COD. Chất liệu, màu sắc, kích cỡ và giá là dữ liệu minh họa; ảnh tham khảo từ nguồn công khai.",
+      "images": [
+        {
+          "file": "images/dj-180-1.webp",
+          "url": "https://cdn.dummyjson.com/product-images/womens-dresses/dress-pea/1.webp"
+        },
+        {
+          "file": "images/dj-180-2.webp",
+          "url": "https://cdn.dummyjson.com/product-images/womens-dresses/dress-pea/2.webp"
+        }
+      ]
+    },
+    {
+      "key": "dj-181",
+      "name": "Đầm đỏ tay dài",
+      "category": "vay-dam",
+      "price": 799000,
+      "color": "Đỏ",
+      "material": "Vải phối",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "source": "https://dummyjson.com/products/181",
+      "slug": "aura-demo-dj-181",
+      "description": "Đầm đỏ tay dài. Bộ sưu tập mẫu Aura & Gem dùng để trải nghiệm chọn sản phẩm, phối đồ và đặt hàng COD. Chất liệu, màu sắc, kích cỡ và giá là dữ liệu minh họa; ảnh tham khảo từ nguồn công khai.",
+      "images": [
+        {
+          "file": "images/dj-181-1.webp",
+          "url": "https://cdn.dummyjson.com/product-images/womens-dresses/marni-red-&-black-suit/1.webp"
+        },
+        {
+          "file": "images/dj-181-2.webp",
+          "url": "https://cdn.dummyjson.com/product-images/womens-dresses/marni-red-&-black-suit/2.webp"
+        }
+      ]
+    },
+    {
+      "key": "dj-182",
+      "name": "Bông tai pha lê xanh",
+      "category": "bong-tai",
+      "price": 189000,
+      "color": "Xanh",
+      "material": "Hợp kim",
+      "sizes": [
+        "One size"
+      ],
+      "source": "https://dummyjson.com/products/182",
+      "slug": "aura-demo-dj-182",
+      "description": "Bông tai pha lê xanh. Bộ sưu tập mẫu Aura & Gem dùng để trải nghiệm chọn sản phẩm, phối đồ và đặt hàng COD. Chất liệu, màu sắc, kích cỡ và giá là dữ liệu minh họa; ảnh tham khảo từ nguồn công khai.",
+      "images": [
+        {
+          "file": "images/dj-182-1.webp",
+          "url": "https://cdn.dummyjson.com/product-images/womens-jewellery/green-crystal-earring/1.webp"
+        },
+        {
+          "file": "images/dj-182-2.webp",
+          "url": "https://cdn.dummyjson.com/product-images/womens-jewellery/green-crystal-earring/2.webp"
+        }
+      ]
+    },
+    {
+      "key": "dj-183",
+      "name": "Bông tai vòng caro xanh",
+      "category": "bong-tai",
+      "price": 219000,
+      "color": "Xanh",
+      "material": "Hợp kim",
+      "sizes": [
+        "One size"
+      ],
+      "source": "https://dummyjson.com/products/183",
+      "slug": "aura-demo-dj-183",
+      "description": "Bông tai vòng caro xanh. Bộ sưu tập mẫu Aura & Gem dùng để trải nghiệm chọn sản phẩm, phối đồ và đặt hàng COD. Chất liệu, màu sắc, kích cỡ và giá là dữ liệu minh họa; ảnh tham khảo từ nguồn công khai.",
+      "images": [
+        {
+          "file": "images/dj-183-1.webp",
+          "url": "https://cdn.dummyjson.com/product-images/womens-jewellery/green-oval-earring/1.webp"
+        },
+        {
+          "file": "images/dj-183-2.webp",
+          "url": "https://cdn.dummyjson.com/product-images/womens-jewellery/green-oval-earring/2.webp"
+        }
+      ]
+    },
+    {
+      "key": "dj-184",
+      "name": "Bông tai lá nhiệt đới",
+      "category": "bong-tai",
+      "price": 169000,
+      "color": "Vàng",
+      "material": "Hợp kim",
+      "sizes": [
+        "One size"
+      ],
+      "source": "https://dummyjson.com/products/184",
+      "slug": "aura-demo-dj-184",
+      "description": "Bông tai lá nhiệt đới. Bộ sưu tập mẫu Aura & Gem dùng để trải nghiệm chọn sản phẩm, phối đồ và đặt hàng COD. Chất liệu, màu sắc, kích cỡ và giá là dữ liệu minh họa; ảnh tham khảo từ nguồn công khai.",
+      "images": [
+        {
+          "file": "images/dj-184-1.webp",
+          "url": "https://cdn.dummyjson.com/product-images/womens-jewellery/tropical-earring/1.webp"
+        },
+        {
+          "file": "images/dj-184-2.webp",
+          "url": "https://cdn.dummyjson.com/product-images/womens-jewellery/tropical-earring/2.webp"
+        }
+      ]
+    },
+    {
+      "key": "fs-2",
+      "name": "Áo thun nam tay raglan",
+      "category": "ao-thun",
+      "price": 229000,
+      "color": "Trắng đen",
+      "material": "Cotton",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "source": "https://fakestoreapi.com/products/2",
+      "slug": "aura-demo-fs-2",
+      "description": "Áo thun nam tay raglan. Bộ sưu tập mẫu Aura & Gem dùng để trải nghiệm chọn sản phẩm, phối đồ và đặt hàng COD. Chất liệu, màu sắc, kích cỡ và giá là dữ liệu minh họa; ảnh tham khảo từ nguồn công khai.",
+      "images": [
+        {
+          "file": "images/fs-2-1.png",
+          "url": "https://fakestoreapi.com/img/71-3HjGNDUL._AC_SY879._SX._UX._SY._UY_t.png"
+        }
+      ]
+    },
+    {
+      "key": "fs-3",
+      "name": "Áo khoác cotton nam",
+      "category": "ao-khoac",
+      "price": 589000,
+      "color": "Nâu",
+      "material": "Cotton",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "source": "https://fakestoreapi.com/products/3",
+      "slug": "aura-demo-fs-3",
+      "description": "Áo khoác cotton nam. Bộ sưu tập mẫu Aura & Gem dùng để trải nghiệm chọn sản phẩm, phối đồ và đặt hàng COD. Chất liệu, màu sắc, kích cỡ và giá là dữ liệu minh họa; ảnh tham khảo từ nguồn công khai.",
+      "images": [
+        {
+          "file": "images/fs-3-1.png",
+          "url": "https://fakestoreapi.com/img/71li-ujtlUL._AC_UX679_t.png"
+        }
+      ]
+    },
+    {
+      "key": "fs-4",
+      "name": "Áo thun nam dài tay",
+      "category": "ao-thun",
+      "price": 279000,
+      "color": "Xanh",
+      "material": "Cotton",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "source": "https://fakestoreapi.com/products/4",
+      "slug": "aura-demo-fs-4",
+      "description": "Áo thun nam dài tay. Bộ sưu tập mẫu Aura & Gem dùng để trải nghiệm chọn sản phẩm, phối đồ và đặt hàng COD. Chất liệu, màu sắc, kích cỡ và giá là dữ liệu minh họa; ảnh tham khảo từ nguồn công khai.",
+      "images": [
+        {
+          "file": "images/fs-4-1.png",
+          "url": "https://fakestoreapi.com/img/71YXzeOuslL._AC_UY879_t.png"
+        }
+      ]
+    },
+    {
+      "key": "fs-16",
+      "name": "Áo khoác biker nữ",
+      "category": "ao-khoac",
+      "price": 699000,
+      "color": "Đen",
+      "material": "Da tổng hợp",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "source": "https://fakestoreapi.com/products/16",
+      "slug": "aura-demo-fs-16",
+      "description": "Áo khoác biker nữ. Bộ sưu tập mẫu Aura & Gem dùng để trải nghiệm chọn sản phẩm, phối đồ và đặt hàng COD. Chất liệu, màu sắc, kích cỡ và giá là dữ liệu minh họa; ảnh tham khảo từ nguồn công khai.",
+      "images": [
+        {
+          "file": "images/fs-16-1.png",
+          "url": "https://fakestoreapi.com/img/81XH0e8fefL._AC_UY879_t.png"
+        }
+      ]
+    },
+    {
+      "key": "fs-5",
+      "name": "Vòng tay mắt xích ánh bạc",
+      "category": "vong-tay",
+      "price": 359000,
+      "color": "Bạc",
+      "material": "Hợp kim",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "source": "https://fakestoreapi.com/products/5",
+      "slug": "aura-demo-fs-5",
+      "description": "Vòng tay mắt xích ánh bạc. Bộ sưu tập mẫu Aura & Gem dùng để trải nghiệm chọn sản phẩm, phối đồ và đặt hàng COD. Chất liệu, màu sắc, kích cỡ và giá là dữ liệu minh họa; ảnh tham khảo từ nguồn công khai.",
+      "images": [
+        {
+          "file": "images/fs-5-1.png",
+          "url": "https://fakestoreapi.com/img/71pWzhdJNwL._AC_UL640_QL65_ML3_t.png"
+        }
+      ]
+    },
+    {
+      "key": "fs-6",
+      "name": "Nhẫn đính đá thanh mảnh",
+      "category": "nhan",
+      "price": 289000,
+      "color": "Bạc",
+      "material": "Hợp kim",
+      "sizes": [
+        "16",
+        "17",
+        "18",
+        "19"
+      ],
+      "source": "https://fakestoreapi.com/products/6",
+      "slug": "aura-demo-fs-6",
+      "description": "Nhẫn đính đá thanh mảnh. Bộ sưu tập mẫu Aura & Gem dùng để trải nghiệm chọn sản phẩm, phối đồ và đặt hàng COD. Chất liệu, màu sắc, kích cỡ và giá là dữ liệu minh họa; ảnh tham khảo từ nguồn công khai.",
+      "images": [
+        {
+          "file": "images/fs-6-1.png",
+          "url": "https://fakestoreapi.com/img/61sbMiUnoGL._AC_UL640_QL65_ML3_t.png"
+        }
+      ]
+    },
+    {
+      "key": "fs-7",
+      "name": "Nhẫn đính đá vuông",
+      "category": "nhan",
+      "price": 329000,
+      "color": "Bạc",
+      "material": "Hợp kim",
+      "sizes": [
+        "16",
+        "17",
+        "18",
+        "19"
+      ],
+      "source": "https://fakestoreapi.com/products/7",
+      "slug": "aura-demo-fs-7",
+      "description": "Nhẫn đính đá vuông. Bộ sưu tập mẫu Aura & Gem dùng để trải nghiệm chọn sản phẩm, phối đồ và đặt hàng COD. Chất liệu, màu sắc, kích cỡ và giá là dữ liệu minh họa; ảnh tham khảo từ nguồn công khai.",
+      "images": [
+        {
+          "file": "images/fs-7-1.png",
+          "url": "https://fakestoreapi.com/img/71YAIFU48IL._AC_UL640_QL65_ML3_t.png"
+        }
+      ]
+    },
+    {
+      "key": "fs-8",
+      "name": "Bông tai vòng ánh hồng",
+      "category": "bong-tai",
+      "price": 159000,
+      "color": "Vàng hồng",
+      "material": "Thép không gỉ",
+      "sizes": [
+        "One size"
+      ],
+      "source": "https://fakestoreapi.com/products/8",
+      "slug": "aura-demo-fs-8",
+      "description": "Bông tai vòng ánh hồng. Bộ sưu tập mẫu Aura & Gem dùng để trải nghiệm chọn sản phẩm, phối đồ và đặt hàng COD. Chất liệu, màu sắc, kích cỡ và giá là dữ liệu minh họa; ảnh tham khảo từ nguồn công khai.",
+      "images": [
+        {
+          "file": "images/fs-8-1.png",
+          "url": "https://fakestoreapi.com/img/51UDEzMJVpL._AC_UL640_QL65_ML3_t.png"
+        }
+      ]
+    },
+    {
+      "key": "un-jeans",
+      "name": "Quần jean xanh dáng thẳng",
+      "category": "quan-jean",
+      "price": 459000,
+      "color": "Xanh denim",
+      "material": "Denim",
+      "sizes": [
+        "28",
+        "29",
+        "30",
+        "31",
+        "32"
+      ],
+      "source": "https://images.unsplash.com/photo-1542272604-787c3835535d",
+      "slug": "aura-demo-un-jeans",
+      "description": "Quần jean xanh dáng thẳng. Bộ sưu tập mẫu Aura & Gem dùng để trải nghiệm chọn sản phẩm, phối đồ và đặt hàng COD. Chất liệu, màu sắc, kích cỡ và giá là dữ liệu minh họa; ảnh tham khảo từ nguồn công khai.",
+      "images": [
+        {
+          "file": "images/un-jeans-1.jpg",
+          "url": "https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=900&q=85&fm=jpg"
+        }
+      ]
+    },
+    {
+      "key": "un-pants",
+      "name": "Quần tây dáng suông",
+      "category": "quan-tay",
+      "price": 399000,
+      "color": "Be",
+      "material": "Vải kaki",
+      "sizes": [
+        "28",
+        "29",
+        "30",
+        "31",
+        "32"
+      ],
+      "source": "https://images.unsplash.com/photo-1473966968600-fa801b869a1a",
+      "slug": "aura-demo-un-pants",
+      "description": "Quần tây dáng suông. Bộ sưu tập mẫu Aura & Gem dùng để trải nghiệm chọn sản phẩm, phối đồ và đặt hàng COD. Chất liệu, màu sắc, kích cỡ và giá là dữ liệu minh họa; ảnh tham khảo từ nguồn công khai.",
+      "images": [
+        {
+          "file": "images/un-pants-1.jpg",
+          "url": "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?auto=format&fit=crop&w=900&q=85&fm=jpg"
+        }
+      ]
+    },
+    {
+      "key": "un-cap",
+      "name": "Nón lưỡi trai casual",
+      "category": "mu-non",
+      "price": 159000,
+      "color": "Trắng",
+      "material": "Cotton",
+      "sizes": [
+        "One size"
+      ],
+      "source": "https://images.unsplash.com/photo-1588850561407-ed78c282e89b",
+      "slug": "aura-demo-un-cap",
+      "description": "Nón lưỡi trai casual. Bộ sưu tập mẫu Aura & Gem dùng để trải nghiệm chọn sản phẩm, phối đồ và đặt hàng COD. Chất liệu, màu sắc, kích cỡ và giá là dữ liệu minh họa; ảnh tham khảo từ nguồn công khai.",
+      "images": [
+        {
+          "file": "images/un-cap-1.jpg",
+          "url": "https://images.unsplash.com/photo-1588850561407-ed78c282e89b?auto=format&fit=crop&w=900&q=85&fm=jpg"
+        }
+      ]
+    },
+    {
+      "key": "un-belt",
+      "name": "Thắt lưng da cổ điển",
+      "category": "that-lung",
+      "price": 249000,
+      "color": "Nâu",
+      "material": "Da tổng hợp",
+      "sizes": [
+        "90CM",
+        "100CM",
+        "110CM"
+      ],
+      "source": "https://images.unsplash.com/photo-1624222247344-550fb60583dc",
+      "slug": "aura-demo-un-belt",
+      "description": "Thắt lưng da cổ điển. Bộ sưu tập mẫu Aura & Gem dùng để trải nghiệm chọn sản phẩm, phối đồ và đặt hàng COD. Chất liệu, màu sắc, kích cỡ và giá là dữ liệu minh họa; ảnh tham khảo từ nguồn công khai.",
+      "images": [
+        {
+          "file": "images/un-belt-1.jpg",
+          "url": "https://images.unsplash.com/photo-1624222247344-550fb60583dc?auto=format&fit=crop&w=900&q=85&fm=jpg"
+        }
+      ]
+    },
+    {
+      "key": "un-necklace",
+      "name": "Dây chuyền mặt nhỏ",
+      "category": "day-chuyen",
+      "price": 299000,
+      "color": "Vàng",
+      "material": "Hợp kim",
+      "sizes": [
+        "40CM",
+        "45CM",
+        "50CM"
+      ],
+      "source": "https://images.unsplash.com/photo-1599643477877-530eb83abc8e",
+      "slug": "aura-demo-un-necklace",
+      "description": "Dây chuyền mặt nhỏ. Bộ sưu tập mẫu Aura & Gem dùng để trải nghiệm chọn sản phẩm, phối đồ và đặt hàng COD. Chất liệu, màu sắc, kích cỡ và giá là dữ liệu minh họa; ảnh tham khảo từ nguồn công khai.",
+      "images": [
+        {
+          "file": "images/un-necklace-1.jpg",
+          "url": "https://images.unsplash.com/photo-1599643477877-530eb83abc8e?auto=format&fit=crop&w=900&q=85&fm=jpg"
+        }
+      ]
+    }
+  ]
+}

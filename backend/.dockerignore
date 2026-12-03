@@ -1,0 +1,7 @@
+target
+.mvn
+mvnw*
+uploads
+.env*
+*.log
+src/test

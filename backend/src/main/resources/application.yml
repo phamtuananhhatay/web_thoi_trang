@@ -1,0 +1,130 @@
+# =============================================================================
+# Cấu hình ứng dụng Spring Boot - Hệ thống quản lý bán hàng thời trang
+# =============================================================================
+
+server:
+  port: 8080
+  tomcat:
+    # Đọc nốt request multipart bị từ chối để client nhận được phản hồi 413.
+    max-swallow-size: 6MB
+
+spring:
+  application:
+    name: fashion-shop
+
+  # --- Cấu hình kết nối Cơ sở dữ liệu PostgreSQL 15+ ---
+  datasource:
+    url: ${SPRING_DATASOURCE_URL:jdbc:postgresql://localhost:5432/fashion_shop_dev}
+    username: ${SPRING_DATASOURCE_USERNAME:fashionshop_user}
+    password: ${SPRING_DATASOURCE_PASSWORD:}
+    driver-class-name: org.postgresql.Driver
+
+  # --- Cấu hình Flyway Migration ---
+  flyway:
+    enabled: true
+    baseline-on-migrate: true
+    locations: classpath:db/migration
+
+  # --- Cấu hình JPA / Hibernate ---
+  jpa:
+    # ddl-auto=validate: CSDL do Flyway quản lý 100%, Hibernate chỉ kiểm tra khớp Entity
+    hibernate:
+      ddl-auto: validate
+    # open-in-view=false: Chống rò rỉ connection pool và triệt tiêu N+1 query ngoài Service
+    open-in-view: false
+    properties:
+      hibernate:
+        jdbc:
+          time_zone: UTC
+
+  # --- Cấu hình Upload File (Mở rộng từ 1MB mặc định lên 5MB) ---
+  servlet:
+    multipart:
+      max-file-size: 5MB
+      max-request-size: 6MB
+
+# --- Cấu hình nghiệp vụ hệ thống (Application Business Config) ---
+app:
+  orders:
+    expiry:
+      enabled: ${APP_ORDER_EXPIRY_ENABLED:true}
+      scan-delay-ms: 300000
+      initial-delay-ms: 300000
+      batch-size: ${APP_ORDER_EXPIRY_BATCH_SIZE:100}
+  # Cấu hình bảo mật hệ thống
+  security:
+    trusted-proxy: ${APP_SECURITY_TRUSTED_PROXY:false}
+    cors-origins: ${APP_CORS_ORIGINS:http://localhost:5173,http://127.0.0.1:5173}
+
+  # Cấu hình bảo mật JWT Stateless (Hết hạn sau 60 phút)
+  # Secret bắt buộc truyền qua biến môi trường APP_JWT_SECRET ở cấu hình chuẩn
+  jwt:
+    secret: ${APP_JWT_SECRET}
+    expiration-ms: 3600000
+
+  # Cấu hình chính sách phí vận chuyển BR-04 (Tính tập trung tại Backend)
+  shipping:
+    flat-fee: ${APP_SHIPPING_FLAT_FEE:30000}        # Phí ship cố định: 30.000 VNĐ
+    free-threshold: ${APP_SHIPPING_FREE_THRESHOLD:500000} # Freeship khi tiền hàng >= 500.000 VNĐ
+
+  # Thư mục lưu trữ ảnh tải lên (nằm ngoài thư mục mã nguồn)
+  upload-dir: ${APP_UPLOAD_DIR:./uploads}
+
+# --- Cấu hình tài liệu API Swagger UI (OpenAPI 3) ---
+springdoc:
+  api-docs:
+    path: /api-docs
+  swagger-ui:
+    path: /swagger-ui.html
+    tags-sorter: alpha
+    operations-sorter: alpha
+
+---
+# =============================================================================
+# Profile: dev (Môi trường Lập trình & Phát triển)
+# =============================================================================
+spring:
+  config:
+    activate:
+      on-profile: dev
+
+  jpa:
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+
+  # Khóa ký dev dự phòng cục bộ khi chưa thiết lập biến môi trường APP_JWT_SECRET
+app:
+  jwt:
+    secret: ${APP_JWT_SECRET:fashion_shop_dev_jwt_secret_key_2026_at_least_32_chars}
+
+logging:
+  level:
+    com.example.fashionshop: DEBUG
+    org.springframework.security: INFO
+
+---
+# =============================================================================
+# Profile: demo (Môi trường Trình diễn & Bảo vệ đồ án)
+# =============================================================================
+spring:
+  config:
+    activate:
+      on-profile: demo
+
+  jpa:
+    show-sql: false
+
+logging:
+  level:
+    com.example.fashionshop: INFO
+
+---
+spring:
+  config:
+    activate:
+      on-profile: perf
+  datasource:
+    url: ${PERF_DATASOURCE_URL}
+

@@ -1,0 +1,65 @@
+# =============================================================================
+# .gitignore - Hệ thống quản lý bán hàng thời trang
+# =============================================================================
+
+# --- Bí mật và Biến môi trường (QUAN TRỌNG NHẤT) ---
+.env
+*.env.local
+
+# --- Java / Maven Build Artifacts ---
+target/
+backend/target/
+*.class
+*.jar
+*.war
+*.ear
+*.log
+
+# --- IDE và Editor ---
+.idea/
+*.iml
+.vscode/
+*.suo
+*.user
+*.swp
+*~
+.project
+.classpath
+.settings/
+
+# --- Hệ điều hành ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Thư mục Upload ảnh sản phẩm ---
+uploads/
+
+# --- Frontend (chuẩn bị cho Phase 7A/7B) ---
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/.cache/
+
+# --- Temporary / Scratch ---
+tmp/
+logs/
+*.log
+
+
+# Keep the website repository limited to runnable source and assets.
+/docs/
+/tmp/
+*.md
+*.pdf
+*.docx
+*.skill
+/backend/src/test/
+/frontend/e2e/
+**/test-results/
+**/playwright-report/
+**/playwright.config.*
+**/application-e2e.yml
+/docker-compose.e2e.yml
+.env.*
+!.env.example

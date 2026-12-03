@@ -1,0 +1,35 @@
+# =============================================================================
+# Docker Compose - Môi trường phát triển (Development)
+# Hệ thống quản lý bán hàng quần áo và trang sức thời trang
+# =============================================================================
+# Cách sử dụng:
+#   1. Sao chép .env.example thành .env và chỉnh sửa nếu cần
+#   2. Khởi chạy: docker compose -f docker-compose.dev.yml up -d
+#   3. Kiểm tra trạng thái: docker compose -f docker-compose.dev.yml ps
+#   4. Dừng: docker compose -f docker-compose.dev.yml down
+#   5. Dừng và xóa dữ liệu: docker compose -f docker-compose.dev.yml down -v
+# =============================================================================
+
+services:
+  postgres:
+    image: postgres:15-alpine
+    container_name: fashion_shop_postgres_dev
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-fashion_shop_dev}
+      POSTGRES_USER: ${POSTGRES_USER:-fashionshop_user}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-fashionshop_secret_2026}
+    ports:
+      - "${POSTGRES_PORT:-5432}:5432"
+    volumes:
+      - postgres_dev_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-fashionshop_user} -d ${POSTGRES_DB:-fashion_shop_dev}"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  postgres_dev_data:
+    driver: local
+

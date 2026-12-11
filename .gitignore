@@ -51,6 +51,7 @@ logs/
 /docs/
 /tmp/
 *.md
+!/README.md
 *.pdf
 *.docx
 *.skill

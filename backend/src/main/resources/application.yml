@@ -2,6 +2,12 @@
 # Cấu hình ứng dụng Spring Boot - Hệ thống quản lý bán hàng thời trang
 # =============================================================================
 
+# Never emit HTTP Authorization headers or multipart/image bodies through wire logging.
+logging:
+  level:
+    org.apache.hc.client5.http.wire: 'OFF'
+    org.apache.hc.client5.http.headers: 'OFF'
+
 server:
   port: 8080
   tomcat:
@@ -40,11 +46,21 @@ spring:
   # --- Cấu hình Upload File (Mở rộng từ 1MB mặc định lên 5MB) ---
   servlet:
     multipart:
+      location: ${APP_MULTIPART_TEMP_DIR:${java.io.tmpdir}/fashion-shop-multipart}
       max-file-size: 5MB
       max-request-size: 6MB
 
 # --- Cấu hình nghiệp vụ hệ thống (Application Business Config) ---
 app:
+  # Chỉ là cấu hình sẵn sàng; không gọi AI khi khởi động hoặc healthcheck.
+  tryon:
+    enabled: ${TRYON_ENABLED:false}
+    api-key: ${OPENAI_API_KEY:}
+    model: ${OPENAI_IMAGE_MODEL:gpt-image-2.6-sunburst}
+    user-hourly-limit: ${TRYON_USER_HOURLY_LIMIT:2}
+    global-daily-limit: ${TRYON_GLOBAL_DAILY_LIMIT:20}
+    max-concurrent: ${TRYON_MAX_CONCURRENT:1}
+    provider-timeout-seconds: ${TRYON_PROVIDER_TIMEOUT_SECONDS:120}
   orders:
     expiry:
       enabled: ${APP_ORDER_EXPIRY_ENABLED:true}

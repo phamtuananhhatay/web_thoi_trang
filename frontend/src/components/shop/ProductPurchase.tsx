@@ -19,6 +19,7 @@ import { Button } from '../ui/Button'
 import { Input } from '../ui/Input'
 import { ProductGallery } from './ProductGallery'
 import { SizeAdvisorModal } from './SizeAdvisorModal'
+import { TryOnButton } from '../tryon/TryOnButton'
 const attributes = ['color', 'size', 'material'] as const
 const labels = { color: 'Màu', size: 'Size', material: 'Chất liệu' }
 type Choices = Partial<Record<typeof attributes[number], string | null>>
@@ -160,6 +161,7 @@ export function ProductPurchase({ product, catalog, refreshProduct }: { product:
       <div className="flex items-end gap-2"><Button variant="secondary" aria-label="Giảm số lượng" disabled={pending || !validQuantity || amount <= 1} onClick={() => setQuantity(String(amount - 1))}>−</Button><Input label="Số lượng" type="number" min="1" max="20" step="1" value={quantity} disabled={pending} onChange={(event) => { setQuantity(event.target.value); setMessage('') }} error={!validQuantity ? 'Số lượng phải là số nguyên từ 1 đến 20.' : exceeds ? 'Tổng số lượng SKU trong giỏ không được vượt quá 20.' : undefined} /><Button variant="secondary" aria-label="Tăng số lượng" disabled={pending || !validQuantity || amount >= 20} onClick={() => setQuantity(String(amount + 1))}>+</Button></div>
       {auth.status === 'guest' ? <Link className="button button-primary" to={`/login?${returnTo}`}>Đăng nhập để thêm vào giỏ</Link> : auth.status === 'authenticated' && auth.user.role === 'CUSTOMER' ? <Button loading={pending} disabled={cart.busy || !selected?.inStock || !validQuantity || exceeds} onClick={() => { void add() }}>Thêm vào giỏ</Button> : <p>{auth.status === 'authenticated' ? 'Giỏ hàng dành cho tài khoản khách hàng.' : auth.status === 'checking' ? 'Đang kiểm tra phiên đăng nhập…' : 'Chưa xác minh được phiên đăng nhập. Vui lòng thử lại ở phần tài khoản.'}</p>}
       {message && <p role={success ? 'status' : 'alert'} className={success ? 'text-green-800' : 'text-red-800'}>{message}</p>}
+      <TryOnButton product={product} variant={selected} categorySlug={categoryMatch?.category.slug} />
     </div>
     <SizeAdvisorModal
       open={advisorOpen}

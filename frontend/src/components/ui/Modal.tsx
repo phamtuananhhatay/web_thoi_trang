@@ -31,6 +31,16 @@ export function Modal({ open, title, description, onClose, children, dismissible
   return (
     <dialog ref={dialogRef} aria-labelledby={titleId} aria-describedby={description ? descriptionId : undefined}
       aria-modal="true" className="modal"
+      onKeyDown={(event) => {
+        if (event.key !== 'Tab') return
+        const dialog = event.currentTarget
+        const controls = [...dialog.querySelectorAll<HTMLElement>('button:not([disabled]), a[href], input:not([disabled]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])')]
+          .filter(element => element.getClientRects().length > 0 && element.tabIndex >= 0)
+        const first = controls[0], last = controls.at(-1)
+        if (!first || !last) { event.preventDefault(); dialog.focus(); return }
+        if (event.shiftKey && document.activeElement === first) { event.preventDefault(); last.focus() }
+        else if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); first.focus() }
+      }}
       onCancel={(event) => { event.preventDefault(); if (dismissible) onClose() }}>
       <div className="flex items-start justify-between gap-4">
         <h2 id={titleId} className="min-w-0 break-words text-2xl font-medium">{title}</h2>

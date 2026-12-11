@@ -92,6 +92,23 @@ public class ProductImageStorage {
         return new StoredImage(new FileSystemResource(path), type);
     }
 
+    /** Đọc nội bộ có giới hạn; không nhận URL ngoài hoặc ghi thêm file. */
+    public StoredBytes readBytes(String imageUrl) {
+        if (imageUrl == null || !imageUrl.startsWith(URL_PREFIX)) {
+            throw new ResourceNotFoundException("Không tìm thấy ảnh sản phẩm");
+        }
+        StoredImage stored = read(imageUrl.substring(URL_PREFIX.length()));
+        try (var stream = Files.newInputStream(stored.resource().getFile().toPath(), LinkOption.NOFOLLOW_LINKS)) {
+            byte[] bytes = stream.readNBytes(MAX_BYTES + 1);
+            if (bytes.length > MAX_BYTES) {
+                throw new MaxUploadSizeExceededException(MAX_BYTES);
+            }
+            return new StoredBytes(bytes, stored.type());
+        } catch (IOException ex) {
+            throw new UncheckedIOException("Không đọc được ảnh sản phẩm", ex);
+        }
+    }
+
     public void delete(String url) {
         try {
             if (!url.startsWith(URL_PREFIX)) {
@@ -141,5 +158,12 @@ public class ProductImageStorage {
     }
 
     public record StoredImage(FileSystemResource resource, MediaType type) {
+    }
+
+    public record StoredBytes(byte[] data, MediaType type) {
+        @Override
+        public String toString() {
+            return "StoredBytes[content=redacted, type=" + type + "]";
+        }
     }
 }

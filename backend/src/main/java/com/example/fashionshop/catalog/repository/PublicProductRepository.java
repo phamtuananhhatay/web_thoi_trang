@@ -72,6 +72,20 @@ public class PublicProductRepository {
                 new MapSqlParameterSource("id", id), PRODUCT_MAPPER).stream().findFirst();
     }
 
+    public Optional<VariantRow> findActiveVariant(long id) {
+        return jdbc.query("""
+                SELECT v.id, v.product_id, v.sku, v.color, v.size, v.material,
+                """ + EFFECTIVE_PRICE + """
+                 AS price
+                FROM product_variants v JOIN products p ON p.id = v.product_id
+                WHERE v.id = :id AND v.is_active
+                """, new MapSqlParameterSource("id", id),
+                (row, index) -> new VariantRow(row.getLong("id"), row.getLong("product_id"),
+                        row.getString("sku"), row.getString("color"), row.getString("size"),
+                        row.getString("material"), row.getBigDecimal("price")))
+                .stream().findFirst();
+    }
+
     public List<VariantRow> findActiveVariants(Collection<Long> productIds, CatalogFilter filter) {
         var parameters = new MapSqlParameterSource("ids", productIds);
         var sql = new StringBuilder("""

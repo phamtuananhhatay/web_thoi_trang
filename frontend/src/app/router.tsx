@@ -1,6 +1,7 @@
 import { createBrowserRouter } from 'react-router'
 import { AppLayout } from '../components/layout/AppLayout'
 import { HomePage } from '../pages/HomePage'
+import { MixAndMatchPage } from '../pages/MixAndMatchPage'
 import { ShopPage } from '../pages/ShopPage'
 import { ProductDetailPage } from '../pages/ProductDetailPage'
 import { StatusPage } from '../pages/StatusPage'
@@ -55,6 +56,7 @@ export const router = createBrowserRouter([
     children: [
       { index: true, element: <HomePage /> },
       { path: 'shop', element: <ShopPage /> },
+      { path: 'mix-and-match', element: <MixAndMatchPage /> },
       { path: 'products/:id', element: <ProductDetailPage /> },
       { path: 'login', element: <AuthPage key="login" mode="login" /> },
       { path: 'register', element: <AuthPage key="register" mode="register" /> },

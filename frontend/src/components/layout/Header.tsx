@@ -21,7 +21,7 @@ export function Header({ catalog }: { catalog: CategoryData }) {
       <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-x-5 gap-y-4 px-5 py-5 sm:px-8">
         <Link to="/" className="font-brand text-3xl leading-relaxed" aria-label="Aura & Gem — trang chủ">Aura &amp; Gem</Link>
         <nav aria-label="Điều hướng chính" className="hidden flex-wrap items-center gap-6 text-sm lg:flex"><NavLink to="/" end>Trang chủ</NavLink><NavLink to="/shop">Sản phẩm</NavLink>{categoryLinks}<Link to="/#our-story">Về Aura &amp; Gem</Link></nav>
-        <div className="flex items-center gap-1"><CartPreview /><MobileMenu key={location.key} categories={catalog.categories} /></div>
+        <div className="flex items-center gap-1"><Link to="/mix-and-match" className="text-sm underline">Phối đồ</Link><CartPreview /><MobileMenu key={location.key} categories={catalog.categories} /></div>
         <div className="flex w-full flex-wrap items-center justify-between gap-4 border-t border-stone-100 pt-4">
           <div className="hidden w-full max-w-xs lg:block"><SearchForm /></div>
           <nav aria-label="Tài khoản" className="flex flex-wrap items-center gap-4 text-sm">

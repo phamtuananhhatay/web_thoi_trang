@@ -106,6 +106,7 @@ public class BaseSecurityConfig {
                         .requestMatchers(HttpMethod.GET, "/api/v1/admin/customers", "/api/v1/admin/customers/{id}")
                         .hasAnyRole("STAFF", "ADMIN")
                         .requestMatchers("/api/v1/admin/**").hasRole("ADMIN")
+                        .requestMatchers("/api/v1/tryon", "/api/v1/tryon/**").hasRole("CUSTOMER")
                         .anyRequest().authenticated()
                 )
                 // Thêm JWT Authentication Filter trước UsernamePasswordAuthenticationFilter

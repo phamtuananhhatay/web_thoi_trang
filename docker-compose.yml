@@ -14,7 +14,15 @@ services:
       retries: 20
   backend:
     build: ./backend
+    mem_limit: 1g
+    stop_grace_period: 150s
+    tmpfs:
+      - /app/tmp:rw,noexec,nosuid,nodev,size=64m,mode=1777
     environment:
+      JAVA_TOOL_OPTIONS: "-XX:MaxRAMPercentage=60.0 -Djava.io.tmpdir=/app/tmp"
+      APP_MULTIPART_TEMP_DIR: /app/tmp/multipart
+      SPRING_LIFECYCLE_TIMEOUT_PER_SHUTDOWN_PHASE: 130s
+      SERVER_SHUTDOWN: graceful
       SPRING_PROFILES_ACTIVE: demo
       SPRING_DATASOURCE_URL: jdbc:postgresql://postgres:5432/${POSTGRES_DB:-fashion_shop_demo}
       SPRING_DATASOURCE_USERNAME: ${POSTGRES_USER:-fashionshop_user}
@@ -26,6 +34,13 @@ services:
       APP_DEMO_ADMIN_PASSWORD: ${APP_DEMO_ADMIN_PASSWORD:?Set demo Admin password}
       APP_DEMO_STAFF_PASSWORD: ${APP_DEMO_STAFF_PASSWORD:?Set demo Staff password}
       APP_DEMO_CUSTOMER_PASSWORD: ${APP_DEMO_CUSTOMER_PASSWORD:?Set demo Customer password}
+      TRYON_ENABLED: ${TRYON_ENABLED:-false}
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+      OPENAI_IMAGE_MODEL: ${OPENAI_IMAGE_MODEL-gpt-image-2.6-sunburst}
+      TRYON_USER_HOURLY_LIMIT: ${TRYON_USER_HOURLY_LIMIT:-2}
+      TRYON_GLOBAL_DAILY_LIMIT: ${TRYON_GLOBAL_DAILY_LIMIT:-20}
+      TRYON_MAX_CONCURRENT: ${TRYON_MAX_CONCURRENT:-1}
+      TRYON_PROVIDER_TIMEOUT_SECONDS: ${TRYON_PROVIDER_TIMEOUT_SECONDS:-120}
     volumes:
       - uploads_data:/app/uploads
     depends_on:
@@ -39,6 +54,10 @@ services:
       retries: 20
   frontend:
     build: ./frontend
+    mem_limit: 128m
+    cpus: 1
+    environment:
+      NGINX_ENTRYPOINT_WORKER_PROCESSES_AUTOTUNE: "1"
     ports:
       - "127.0.0.1:${WEB_PORT:-8088}:80"
     depends_on:

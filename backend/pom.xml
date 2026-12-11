@@ -117,6 +117,24 @@
 
         <!-- === Tiện ích === -->
 
+        <!-- Try-on: WebP thuần Java; metadata để đọc hướng EXIF trước khi bỏ metadata. -->
+        <dependency>
+            <groupId>com.twelvemonkeys.imageio</groupId>
+            <artifactId>imageio-webp</artifactId>
+            <version>3.15.0</version>
+        </dependency>
+        <dependency>
+            <groupId>com.drewnoakes</groupId>
+            <artifactId>metadata-extractor</artifactId>
+            <version>2.19.0</version>
+        </dependency>
+
+        <!-- Transport riêng cho try-on: tắt retry/redirect và hủy request ở deadline. -->
+        <dependency>
+            <groupId>org.apache.httpcomponents.client5</groupId>
+            <artifactId>httpclient5</artifactId>
+        </dependency>
+
         <!-- Lombok: giảm boilerplate getter/setter/builder -->
         <dependency>
             <groupId>org.projectlombok</groupId>
